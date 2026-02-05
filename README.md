@@ -36,12 +36,12 @@ Authorization: Bearer <token>
 
 | Login | Password | Token                                                            | Role |
 |-------|--------|------------------------------------------------------------------|------|
-| user3 | 123456 | 2b283555a38c628b9050e767b1818982139492511e7dda64db940bf75685dc3b | ROOT |
-| user4 | 123456 | 3269f2a65010189c07d7d6e5a370835918849ed1eae0bedbfa8c1a17332e6bf4 | ROOT |
-| user5 | 123456 | 228e51ea2bcd617e84300dc19c0bab619e36596a65863ee0517f3e2ef31b5f03 | ROOT |
-| user6 | 123456 | 193379064668751eabe536829c431835b5977aa96c671b91f7c4d4f922302088 | USER |
-| user7 | 123456 | eed39963c7b28275a144104881b49a5c401a6964f5fd5e2c437e1cd515dda8ca | USER |
-| user8 | 123456 | 9cb51dccf41d9275125f1e8b4b3cb2506aa007c6f6b773d1b8883fedc709ff2c | USER |
+| user3 | 123456 | 21c4413e728f84b6875672054f153795d285298aee24354ac24753260d319dae | ROOT |
+| user4 | 123456 | 511d11d309f78c70b1e2ca79e6d271923f2b87be720dc9f27dab46430bc4ce05 | ROOT |
+| user5 | 123456 | 4c5a076dcc5e1ee9d2b409e5dc9acd804b287d7fbfcf657b68589b7d9bb44a3e | ROOT |
+| user6 | 123456 | b034d8e8d7c6da4e1f0899a4a81927d5b92c8d9bad98b81ac4ab16a11cba59d4 | USER |
+| user7 | 123456 | f19670e7c66389024ddf3eba1c6e12ae7a246aa8f0ee2572d154e1cf875e462d | USER |
+| user8 | 123456 | 76891499da1eb3201e21e1c9edde43465ef6def3463ab754c33997425ca458f9 | USER |
 
 ## Endpoints
 
@@ -52,7 +52,7 @@ Authorization: Bearer <token>
 **Request:**
 ```json
 {
-    "login": "user1",
+    "login": "user3",
     "password": "123456"
 }
 ```
@@ -60,7 +60,7 @@ Authorization: Bearer <token>
 **Response (200):**
 ```json
 {
-    "token": "ddf829669793bb5e01932bba568b8a2eb104a0151f57fdfc6f3c3bf1462a2723",
+    "token": "21c4413e728f84b6875672054f153795d285298aee24354ac24753260d319dae",
     "expired_at": 1772721708
 }
 ```
